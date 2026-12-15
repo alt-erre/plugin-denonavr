@@ -16,6 +16,7 @@
     "licence": "AGPL",
     "author": "Loïc, Aurélien Léovant (alt-erre)",
     "require": "3.0",
+    "hasOwnDeamon": true,
     "category": "multimedia",
     "changelog": "https:\/\/doc.jeedom.com\/#language#\/plugins\/multimedia\/denonavr\/changelog",
     "documentation": "https:\/\/doc.jeedom.com\/#language#\/plugins\/multimedia\/denonavr\/",

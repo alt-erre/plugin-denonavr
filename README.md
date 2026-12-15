@@ -20,6 +20,24 @@ Plugin Jeedom permettant de piloter et de superviser les amplificateurs Home-Cin
   - Sélection de la source d'entrée et retour d'état (`Entrée`)
   - Retour du mode audio / surround actif (`Audio`)
 
+- **Suivi immédiat (Mode HEOS)** :
+  - Un démon écoute l'amplificateur (telnet, port `23`) : les changements faits à la télécommande remontent aussitôt dans Jeedom. Il n'envoie que des questions, jamais d'ordre.
+  - L'état est aussi relu chaque minute en secours, ou tous les quarts d'heure si l'amplificateur est éteint.
+- **Choix du mode audio (Mode HEOS, zone principale)** : liste synchronisée avec le mode réel.
+
+> Si l'amplificateur coupe son réseau en veille, il ne peut pas être allumé depuis Jeedom, et son allumage n'est détecté qu'une fois son réseau revenu.
+
+---
+
+## Tests
+
+Sans amplificateur ni Jeedom :
+
+```
+php tests/run.php                          # extension simplexml requise
+python3 -m unittest discover -s tests
+```
+
 ---
 
 ## Crédits et Licence
